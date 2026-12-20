@@ -10,7 +10,7 @@ milliseconds and uses 0 RAM when nothing runs. The same binary on a laptop, a se
 isolated browser instead of on your computer. Linux, Windows and macOS, with local models on your own
 GPU.
 
-<a href="https://getkern.dev"><img src="https://raw.githubusercontent.com/getkern/kern/main/assets/kern-browser-tour-v7.gif" width="720" alt="Kern Browser: the AI works in an isolated browser, with the chat beside it."></a>
+<a href="https://getkern.dev"><img src="https://raw.githubusercontent.com/getkern/kern/main/assets/kern-browser-tour-v8.gif" width="720" alt="Kern Browser: the AI works in an isolated browser, with the chat beside it."></a>
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/getkern/kern/main/install.sh | sh
